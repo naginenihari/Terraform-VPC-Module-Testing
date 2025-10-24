@@ -7,7 +7,9 @@
 
 ##VPC creation
 module "vpc" {
- source = "../Terraform-Module-VPC" 
+ ##source = "../Terraform-Module-VPC" 
+## source = "git::https://github.com/naginenihari/Terraform-Module-VPC.git"
+ source = "git::https://github.com/naginenihari/Terraform-Module-VPC.git?ref=main"
  vpc_cidr=var.vpc_cidr
  project_name=var.project_name
  environment=var.environment
